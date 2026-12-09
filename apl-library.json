@@ -1,20 +1,20 @@
 {
-  "name": "pyaxmlparser",
-  "package": "pyaxmlparser",
-  "version": "1.0.0",
-  "title": "مكتبة pyaxmlparser — مكتبة pyaxmlparser للغة APL للغة APL",
-  "description": "مكتبة pyaxmlparser للغة APL. كلمات عربية للغة APL تلف حزمة pyaxmlparser.",
-  "entry": "pyaxmlparser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyaxmlparser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyaxmlparser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyaxmlparser"
+ "name": "pyaxmlparser",
+ "package": "pyaxmlparser",
+ "version": "1.0.0",
+ "title": "مكتبة pyaxmlparser للغة APL",
+ "description": "مكتبة pyaxmlparser للغة APL. كلمات عربية للغة APL تلف حزمة pyaxmlparser.",
+ "entry": "pyaxmlparser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyaxmlparser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyaxmlparser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyaxmlparser"
 }
